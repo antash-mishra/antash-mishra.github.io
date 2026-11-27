@@ -8,6 +8,7 @@ This file is a map of https://antash.dev; https://antash.dev/llms-full.txt carri
 
 ## Projects
 
+- [28](https://respawnfi.com): Twenty-Eight, the four-player card game, in the browser and on Android. Game; built with Racket, TypeScript, Three.js, Vulkan.
 - [Torchlight](https://antash.dev/blog/torchlight-0-1): A launcher for my Linux desktop that answers each keystroke in under 5 ms. Desktop app; built with C, GTK 4, X11, Wayland.
 - [Sunoto](https://github.com/shakdwipeea/voice-dictation/releases): Voice dictation for the Mac, with speech recognition that never leaves the machine. Desktop app; built with Rust, MLX, Parakeet, macOS.
 - [Vaani](https://agents.corrodedlabs.com): A voice AI agent platform for phone calls, WhatsApp and Instagram. Full-stack; built with WebRTC, FastAPI, Next.js, LLMs, TTS/STT.
@@ -19,6 +20,7 @@ This file is a map of https://antash.dev; https://antash.dev/llms-full.txt carri
 
 ## Writing
 
+- [28: a card game we wrote in Racket](https://antash.dev/blog/introducing-twenty-eight.md): We made 28, the card game Twenty-Eight, playable in the browser at respawnfi.com and on Android. How a hand goes, why it is called 28, and how we built it: a Racket server and our own game engine, Apsis. (2026-11-28)
 - [Torchlight 0.1: a launcher for Linux that answers in under 5 ms](https://antash.dev/blog/torchlight-0-1.md): Releasing Torchlight, a Spotlight-style launcher for Linux written in C: forgiving search over apps, settings and half a million files, a quiet daemon, and a popup that looks like teletext. (2026-10-22)
 - [From Marching Squares to Marching Cubes](https://antash.dev/blog/understanding-marching-cubes.md): A visual exploration of marching cubes, starting with the smaller 2D idea of marching squares and building up to surface extraction in 3D. (2026-06-04)
 - [Building a Tiny 3D Dataset Instead of Downloading a Giant One](https://antash.dev/blog/tiny3dlatent-devlog-01-procedural-3d-dataset.md): The first Tiny3D-Latent devlog: starting a native-3D generation project by building a small procedural voxel dataset from scratch. (2026-05-17)

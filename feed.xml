@@ -6,7 +6,18 @@
     <atom:link href="https://antash.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>Writing by Antash Mishra: notes from building things.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 22 Oct 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>28: a card game we wrote in Racket</title>
+      <link>https://antash.dev/blog/introducing-twenty-eight</link>
+      <guid isPermaLink="true">https://antash.dev/blog/introducing-twenty-eight</guid>
+      <pubDate>Sat, 28 Nov 2026 00:00:00 GMT</pubDate>
+      <description>We made 28, the card game Twenty-Eight, playable in the browser at respawnfi.com and on Android. How a hand goes, why it is called 28, and how we built it: a Racket server and our own game engine, Apsis.</description>
+      <category>Release</category>
+      <category>Game Development</category>
+      <category>Racket</category>
+      <category>Three.js</category>
+    </item>
     <item>
       <title>Torchlight 0.1: a launcher for Linux that answers in under 5 ms</title>
       <link>https://antash.dev/blog/torchlight-0-1</link>

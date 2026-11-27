@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://antash.dev/</loc><lastmod>2026-10-22</lastmod></url>
+  <url><loc>https://antash.dev/</loc><lastmod>2026-11-28</lastmod></url>
+  <url><loc>https://antash.dev/blog/introducing-twenty-eight</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://antash.dev/blog/torchlight-0-1</loc><lastmod>2026-10-22</lastmod></url>
   <url><loc>https://antash.dev/blog/understanding-marching-cubes</loc><lastmod>2026-06-04</lastmod></url>
   <url><loc>https://antash.dev/blog/tiny3dlatent-devlog-01-procedural-3d-dataset</loc><lastmod>2026-05-17</lastmod></url>

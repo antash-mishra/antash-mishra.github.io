@@ -15,7 +15,7 @@ A launcher for Linux. Press a shortcut, type a few letters, and open any app, se
 
 Released 14 October 2026Version 0.1.6Written in CUbuntu, Mint, Fedora, Arch and more
 
-P100Torchlight7.3msSat 21 Nov 22:07/06
+P100Torchlight7.8msFri 27 Nov 22:44/14
 
 __Apps1
 
