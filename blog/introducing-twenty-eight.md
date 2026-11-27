@@ -9,7 +9,7 @@ Twenty-Eight is a trick-taking card game for four players in two teams. Play it 
 
 [Play at respawnfi.com](https://respawnfi.com)[Get it on Google Play](https://play.google.com/store/apps/details?id=com.respawnfi.twentyeight)[Source on GitHub](https://github.com/corrodedlabs/synth)
 
-One hand against the bots, from the deal to the result.
+One hand against the bots, from the deal to the result. Sound on.
 
 ## How a hand goes
 
