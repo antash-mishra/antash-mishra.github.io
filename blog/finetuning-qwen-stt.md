@@ -71,7 +71,7 @@ All numbers below are on the same Hindi benchmark set (4,740 samples).
 | System | WER | CER |
 |---|---:|---:|
 | Sarvam Saaras v3 | **17.12%** | 8.82% |
-| **My best fine-tuned open-source model (Qwen 0.6B + LoRA)** | **24.67%** | 12.43% |
+| **My best fine-tuned open-source model ([Qwen 0.6B + LoRA](https://huggingface.co/antash420/qwen3-asr-0.6b-hindi))** | **24.67%** | 12.43% |
 | Azure Speech | 29.22% | 20.06% |
 | Qwen3-ASR-0.6B Base | 31.17% | 18.57% |
 | Whisper Large v3 | 44.58% | 28.73% |
@@ -83,3 +83,5 @@ For my voicebot use case, the best balance so far is:
 - low latency from the base architecture
 - big quality gain from targeted LoRA fine-tuning
 - final verified score: **24.67% WER**
+
+The fine-tuned model is available on Hugging Face: [antash420/qwen3-asr-0.6b-hindi](https://huggingface.co/antash420/qwen3-asr-0.6b-hindi).
