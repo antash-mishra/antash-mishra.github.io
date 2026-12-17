@@ -8,7 +8,7 @@ This file is a map of https://antash.dev; https://antash.dev/llms-full.txt carri
 
 ## Projects
 
-- [28](https://respawnfi.com): Twenty-Eight, the four-player card game, in the browser and on Android. Game; built with Racket, TypeScript, Three.js, Vulkan.
+- [28](https://play.google.com/store/apps/details?id=com.respawnfi.twentyeight): Twenty-Eight, the four-player card game, in the browser and on Android. Game; built with Racket, TypeScript, Three.js, Vulkan.
 - [Torchlight](https://antash.dev/blog/torchlight-0-1): A launcher for my Linux desktop that answers each keystroke in under 5 ms. Desktop app; built with C, GTK 4, X11, Wayland.
 - [Sunoto](https://github.com/shakdwipeea/voice-dictation/releases): Voice dictation for the Mac, with speech recognition that never leaves the machine. Desktop app; built with Rust, MLX, Parakeet, macOS.
 - [Vaani](https://agents.corrodedlabs.com): A voice AI agent platform for phone calls, WhatsApp and Instagram. Full-stack; built with WebRTC, FastAPI, Next.js, LLMs, TTS/STT.

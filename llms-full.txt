@@ -20,8 +20,8 @@ The trick-taking card game Twenty-Eight, live in the browser and on Google Play.
 
 - Category: Game
 - Built with: Racket, TypeScript, Three.js, Vulkan
-- Play it: https://respawnfi.com
 - Get it on Google Play: https://play.google.com/store/apps/details?id=com.respawnfi.twentyeight
+- Play it: https://28.corrodedlabs.com
 - Read the release post: https://antash.dev/blog/introducing-twenty-eight
 - Source: https://github.com/corrodedlabs/synth
 
@@ -227,7 +227,7 @@ A launcher for Linux. Press a shortcut, type a few letters, and open any app, se
 
 Released 14 October 2026Version 0.1.6Written in CUbuntu, Mint, Fedora, Arch and more
 
-P100Torchlight8.3msThu 17 Dec 07:37/40
+P100Torchlight5.7msThu 17 Dec 09:25/00
 
 __Apps1
 
