@@ -28,9 +28,9 @@ This file is a map of https://antash.dev; https://antash.dev/llms-full.txt carri
 
 ## Work
 
-- Full Stack Developer (Consultant), Piramal Finance (Aug 2025 – Present): I build Piramal’s internal web and mobile apps for analytics, lending and employee performance.
-- Full Stack Developer, Freelance (Nov 2024 – Aug 2025): Built and launched Vaani, a platform for voice and messaging AI agents.
-- Data Engineer, Piramal Finance (Jun 2022 – Dec 2024): Built the partner data marts, leadership dashboards and internal tools behind Piramal’s reporting.
+- Full Stack Developer (Consultant), Piramal Finance (Aug 2025 – Present): Building Piramal Finance’s company-wide analytics platform serving 10,000+ employees across web and mobile.
+- Full Stack Developer, Freelance (Nov 2024 – Aug 2025): Built and launched Vaani, a real-time voice and messaging AI agent platform.
+- Data Engineer, Piramal Finance (Jun 2022 – Dec 2024): Built the Snowflake data marts, multi-source SQL pipelines, and custom visuals powering Piramal’s reporting.
 
 ## Links
 

@@ -115,37 +115,39 @@ Built a diffusion model from scratch. The model is able to generate images of fl
 
 Aug 2025 – Present, Remote
 
-I build Piramal’s internal web and mobile apps for analytics, lending and employee performance.
+Building Piramal Finance’s company-wide analytics platform serving 10,000+ employees across web and mobile.
 
-- Built geospatial lending and fraud analysis into MapVerse, with map rendering, filtering and PostgreSQL APIs that handle over a million points.
-- Delivered the sales and collections incentive dashboards: scorecards and earnings summaries that show teams their performance and payouts.
-- Built Shodh end to end and automated its data refreshes, from 1–2 days to minutes, with tests, security fixes and Kubernetes deployment.
-- Added push notifications, deep links and Microsoft Intune protection to the Android and iOS analytics apps used by about 10,000 employees.
+- Architected a Next.js 14 / Webpack Module Federation micro-frontend platform unifying 18 business verticals across polyrepos with shared SSO and UI libraries, including the host shell, sales and collections incentive MFEs, and Power BI embeds.
+- Scaled a 1M+ record geospatial lending and fraud risk module (Leaflet, D3/TopoJSON, FastAPI) using pre-computed BallTree/HDBSCAN clusters, Protobuf + gzip payloads, and viewport pixel-grid decluttering.
+- Built a self-serve Flask + S3 Parquet/PyArrow decision-tree app with TTL caching so risk and credit teams can interactively build and prune trees and upload 50 MB datasets without writing SQL or Python.
+- Automated dataset refreshes with AWS Glue jobs triggered via ECS and API Gateway with status and error run tracking, cutting turnaround from 1–2 days to minutes.
+- Deployed services on EKS via multi-stage Docker builds, ConfigMaps, health probes, and ECR/GitHub Actions CI/CD, and hardened endpoints with parameterized SQL, table allowlists, XSS validation, and CSP/HSTS headers.
+- Built the React Native WebView wrapper (iOS/Android) with a native JS bridge, adding FCM/APNs push notifications, deep linking, Microsoft Intune app protection, keychain storage, and root/jailbreak detection.
 
-Tools: React, Next.js, TypeScript, React Native, Node.js, PostgreSQL, AWS, Kubernetes
+Tools: Next.js 14, React, TypeScript, React Native, Python (FastAPI, Flask), PostgreSQL, AWS (Glue, ECS, S3, API Gateway), Kubernetes, Docker
 
 ### Full Stack Developer, Freelance
 
 Nov 2024 – Aug 2025, Remote
 
-Built and launched Vaani, a platform for voice and messaging AI agents.
+Built and launched Vaani, a real-time voice and messaging AI agent platform.
 
-- Designed its real-time voice stack (WebRTC, speech-to-text, LLM tool calling, text-to-speech), replying in under 500 ms.
-- Put agents on phone lines, WhatsApp and Instagram, with campaigns, call recordings and transcripts in one dashboard.
-- Also shipped a React Native event app with live chat on a Go backend.
+- Built the real-time voice AI stack (WebRTC, STT, LLM tool calling, TTS, Krisp noise cancellation), achieving sub-500 ms end-to-end response latency.
+- Deployed agents across SIP phone lines, WhatsApp, and Instagram with outbound campaigns, call recordings, and transcripts in a unified admin dashboard.
 
-Tools: WebRTC, FastAPI, Next.js, Go, React Native
+Tools: Python, Pipecat, WebRTC, Krisp, SIP, Fly.io
 
 ### Data Engineer, Piramal Finance
 
 Jun 2022 – Dec 2024, Bengaluru, India
 
-Built the partner data marts, leadership dashboards and internal tools behind Piramal’s reporting.
+Built the Snowflake data marts, multi-source SQL pipelines, and custom visuals powering Piramal’s reporting.
 
-- Centralized partner data into marts that reporting and decisions ran on.
-- Contributed to React Native charting libraries for mobile analytics.
+- Designed a centralized Snowflake data mart unifying channel partner lending data, powering Power BI dataflows, apps, and external partner-facing dashboards.
+- Built multi-source Snowflake SQL pipelines powering sales operations and team productivity KPIs across branch and location hierarchies for sales teams and senior leadership.
+- Built custom D3.js and Deneb visuals for Power BI, developed internal reporting web tools, and contributed to React Native charting libraries for mobile analytics.
 
-Tools: Python, Snowflake, Power BI, D3.js
+Tools: Snowflake, SQL, Power BI (Dataflows, Apps), D3.js, Deneb, React Native
 
 ## Writing
 
@@ -227,7 +229,7 @@ A launcher for Linux. Press a shortcut, type a few letters, and open any app, se
 
 Released 14 October 2026Version 0.1.6Written in CUbuntu, Mint, Fedora, Arch and more
 
-P100Torchlight7.1msThu 17 Dec 06:59/02
+P100Torchlight4.6msThu 17 Dec 07:28/34
 
 __Apps1
 
