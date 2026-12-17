@@ -3,11 +3,11 @@
 2026-11-28 by Antash Mishra. 2 min read. Tags: Release, Game Development, Racket, Three.js.
 Original: https://antash.dev/blog/introducing-twenty-eight
 
-> We made 28, the card game Twenty-Eight, playable in the browser at respawnfi.com and on Android. How a hand goes, why it is called 28, and how we built it: a Racket server and our own game engine, Apsis.
+> We made 28, the card game Twenty-Eight, playable in the browser at 28.corrodedlabs.com and on Android. How a hand goes, why it is called 28, and how we built it: a Racket server and our own game engine, Apsis.
 
 Twenty-Eight is a trick-taking card game for four players in two teams. Play it in your browser or on Android, with friends by sharing a table's link, or with bots.
 
-[Play at respawnfi.com](https://respawnfi.com)[Get it on Google Play](https://play.google.com/store/apps/details?id=com.respawnfi.twentyeight)[Source on GitHub](https://github.com/corrodedlabs/synth)
+[Play at 28.corrodedlabs.com](https://28.corrodedlabs.com)[Get it on Google Play](https://play.google.com/store/apps/details?id=com.respawnfi.twentyeight)[Source on GitHub](https://github.com/corrodedlabs/synth)
 
 One hand against the bots, from the deal to the result. Sound on.
 
